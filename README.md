@@ -1,2 +1,5 @@
-# AudioSCG
-Implementation of our paper.
+## AudioSCG
+
+Official implementation of our paper.
+
+All relevant resources will be released upon acceptance.
